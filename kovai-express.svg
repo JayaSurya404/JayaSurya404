@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="title">
-<title id="title">Jaya Surya — Full-stack developer in Coimbatore, India. A train crosses the city at dusk.</title>
+<title id="title">Notice. Build. Refine. A train crosses Coimbatore at dusk.</title>
 <defs>
 <radialGradient id="sky" cx="81%" cy="71%" r="77%"><stop stop-color="#efae91"/><stop offset=".25" stop-color="#7e6992"/><stop offset=".53" stop-color="#174450"/><stop offset="1" stop-color="#0b191e"/></radialGradient>
 <linearGradient id="shade"><stop stop-color="#09171c"/><stop offset="1" stop-color="#09171c" stop-opacity="0"/></linearGradient>
 <pattern id="windows" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="11" height="8" y="2" fill="#ffe2a7" rx="1.4"/></pattern>
 <clipPath id="edge"><rect width="1200" height="350" rx="24"/></clipPath>
 <style>
-.express {animation:travel 34s linear infinite}
-@keyframes travel {from{transform:translateX(-1030px)}to{transform:translateX(630px)}}
+.express {animation:travel 26s linear -13s infinite}
+@keyframes travel {from{transform:translateX(-1060px)}to{transform:translateX(630px)}}
 @media(prefers-reduced-motion:reduce){.express{animation:none}}
 </style>
 </defs>
@@ -23,9 +23,9 @@
 <rect width="790" height="297" fill="url(#shade)"/>
 <g font-family="Arial, sans-serif" fill="#fffbee">
 <circle cx="70" cy="63" r="6" fill="#81edb5"/>
-<text x="89" y="70" fill="#b3eedb" font-size="18" font-weight="bold" letter-spacing="3">COIMBATORE, INDIA</text>
-<text x="59" y="166" font-size="97" font-weight="bold" letter-spacing="-5">Jaya <tspan font-family="Georgia,serif" font-style="italic" fill="#efd2ff">Surya.</tspan></text>
-<text x="65" y="218" font-size="31" letter-spacing=".4">Full-stack developer</text>
+<text x="89" y="70" fill="#b3eedb" font-size="18" font-weight="bold" letter-spacing="3">HOW I WORK</text>
+<text x="59" y="156" font-size="66" font-weight="bold" letter-spacing="-3">Notice. Build. <tspan font-family="Georgia,serif" font-style="italic" fill="#efd2ff">Refine.</tspan></text>
+<text x="65" y="218" font-size="31" letter-spacing=".4">Start with one repeated task.</text>
 </g>
 <path d="M0 297H1200V350H0Z" fill="#09171d"/>
 <path d="M0 297H1200" stroke="#a08a91" stroke-width="3"/>

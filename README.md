@@ -1,45 +1,35 @@
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/kovai-express.svg" alt="Jaya Surya · Full-stack developer · Coimbatore, India">
-</p>
+![Jaya Surya · Full-stack developer in Coimbatore, India · Open to work](https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/profile/hero.png)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jayasurya404/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/JayaSurya404/Portfolio"><b>Portfolio source</b></a>
+  <a href="https://www.linkedin.com/in/jayasurya404/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/JayaSurya404/Portfolio"><b>Portfolio code ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/JayaSurya404?tab=repositories"><b>All repositories ↗</b></a>
 </p>
 
 ### வணக்கம், I’m Jaya Surya.
 
-I’m a computer science student at Sri Shakthi Institute of Engineering and Technology. I like finding out how people do their jobs, especially the parts they still manage with spreadsheets, phone calls and reminders. That’s where I look for ideas for SaaS products and AI tools.
+I’m a computer science student at Sri Shakthi Institute of Engineering and Technology. I build **SaaS products and AI tools**. My favourite place to start is a task someone still does by hand every day.
 
-**Open to software engineering roles and internships across India.**
+I’m open to **software engineering roles and internships across India**.
 
 ## Selected work
 
-### [VoiceNexus](https://github.com/JayaSurya404/voicenexus) · Real-time voice AI
+[![VoiceNexus · AI sales calls with Fastify, Twilio and Gemini Live](https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/profile/voice.png)](https://github.com/JayaSurya404/voicenexus)
 
-A sales rep can review a call plan before the AI dials and check suggested follow-ups against the conversation afterwards. I connected Twilio audio to Gemini Live through a Fastify gateway.
+[![ClassMate AI · Chrome study assistant built with TypeScript and Manifest V3](https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/profile/study.png)](https://github.com/JayaSurya404/classmate-ai)
 
-`Next.js` `Fastify` `Twilio` `Gemini Live` `Supabase`
-
-### [ClassMate AI](https://github.com/JayaSurya404/classmate-ai) · A study companion for Chrome
-
-I wanted to ask a question about a textbook page without leaving it. ClassMate opens beside the page, waits for the student to share it and keeps API credentials on the device.
-
-`TypeScript` `Manifest V3` `Chrome Side Panel` `pnpm`
-
-### [LeadNexus](https://github.com/JayaSurya404/leadnexus) · Sales software
-
-Which campaign brought in a customer? LeadNexus keeps the original enquiry attached to a lead as it moves through the sales pipeline. PostgreSQL row-level security keeps each business’s records separate.
-
-`Next.js` `TypeScript` `PostgreSQL` `Supabase`
+[![LeadNexus · Campaign tracking with Next.js, Supabase and PostgreSQL](https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/profile/lead.png)](https://github.com/JayaSurya404/leadnexus)
 
 ## Hackathon builds
 
-- **[InfraSight AI](https://github.com/JayaSurya404/TR-152-HackOrbit--) · HackOrbit** — We mapped survey scores to ward boundaries in Leaflet so people could compare access to water and electricity across neighbourhoods.
-- **[LegalBridge India](https://github.com/JayaSurya404/LegalBridge) · JCT SDG Hackathon** — We built a review tool with Next.js and FastAPI that flags conflicting details in fictional case files and links each finding to its source.
+**[InfraSight AI ↗](https://github.com/JayaSurya404/TR-152-HackOrbit--) · HackOrbit**  
+We combined survey scores with ward boundaries in Leaflet to help people compare water and electricity access across neighbourhoods.
 
-## What I’m learning
+**[LegalBridge India ↗](https://github.com/JayaSurya404/LegalBridge) · JCT SDG Hackathon**  
+We built a Next.js and FastAPI prototype that flags contradictions in fictional case files and links each finding to the source document.
 
-I’m exploring how voice agents should handle interruptions. When a caller starts speaking halfway through an answer, how quickly can the agent stop talking and pick up the new thread?
+![How I work · Notice, build, refine. A train crosses Coimbatore at dusk.](https://raw.githubusercontent.com/JayaSurya404/JayaSurya404/main/kovai-express.svg)
 
-[Browse all repositories →](https://github.com/JayaSurya404?tab=repositories)
+In ClassMate AI, I wanted to ask a question about a textbook without switching tabs. That led me to a Chrome side panel and a choice about privacy. The extension waits for the student to share the page before it reads it.
+
+**Currently exploring** how a voice agent can stop speaking when a caller interrupts and pick up the new thread without losing context.
